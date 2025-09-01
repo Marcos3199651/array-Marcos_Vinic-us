@@ -9,3 +9,7 @@ Como executar o programa
 2. Salve o código Python em um arquivo, por exemplo: array.py.
 4. Abra um terminal ou prompt de comando na pasta onde o arquivo foi salvo.
 5. Execute o programa com o comando:
+Ao roda o código aparecera
+ Primeiro elemento: Ana
+Terceiro elemento: Carlos
+Último elemento: Eduardo
